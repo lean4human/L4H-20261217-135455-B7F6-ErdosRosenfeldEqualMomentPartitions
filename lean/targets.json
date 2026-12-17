@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-135455-B7F6-ErdosRosenfeldEqualMomentPartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "325cff29211f19adceedc16ef640b7f9ad1b74fc984549a406ee89787ae93b46",
+      "source": {
+        "revision": "8057440d9b5f93f0fa4631c773724cc43b09da33",
+        "path": "README.md",
+        "sha256": "5cfd1d23200f49376223780db31fc277150c2ac60ece63a4a784e14adc77e7be",
+        "authors": [
+          "Paul Erdős",
+          "Moshe Rosenfeld"
+        ],
+        "locator": "§4, printed p. 358 (PDF p. 6), paragraph beginning “We wondered whether replacing the 8 factors”, passage proposing 12 distinct integers and at least 5 partitions into pairs of 6-tuples.",
+        "prior_credit": "Paul Erdős and Moshe Rosenfeld proposed this construction in their 1997 paper as a way to obtain five small factor differences."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a set $A\\subseteq\\mathbb{Z}$ of twelve distinct integers that admits at least five distinct unordered partitions into two disjoint six-element sets with equal sums and equal sums of squares?\n\nFor a six-element subset $S\\subseteq A$, the other half is $A\\setminus S$. The two equalities required of a partition are\n$$\n\\sum_{x\\in S}x=\\sum_{x\\in A\\setminus S}x,\\qquad\n\\sum_{x\\in S}x^2=\\sum_{x\\in A\\setminus S}x^2.\n$$\n\nEquivalently, can one choose such a set $A$ and an anchor $a\\in A$ so that at least five distinct six-element subsets $S\\subseteq A$ contain $a$ and satisfy both equalities?",
+          "title": "Twelve distinct integers with five or more partitions into halves with equal sums and equal sums of squares",
+          "value": "The target captures the paper’s proposed integer configuration as a yes-or-no question in its own right. It specifies how to count each qualifying split once by selecting the half containing a fixed member."
+        },
+        "zh": {
+          "statement": "是否存在一个由十二个不同整数组成的集合 $A\\subseteq\\mathbb{Z}$，使它至少有五种不同的无序分法，每种都将 $A$ 分成两个互不相交的六元素集合，且两组的元素和相等、平方和也相等？\n\n对任一六元素子集 $S\\subseteq A$，另一组为 $A\\setminus S$。每种分法须满足\n$$\n\\sum_{x\\in S}x=\\sum_{x\\in A\\setminus S}x,\\qquad\n\\sum_{x\\in S}x^2=\\sum_{x\\in A\\setminus S}x^2.\n$$\n\n等价地，能否选取这样的集合 $A$ 和一个固定元素 $a\\in A$，使 $A$ 至少有五个不同的六元素子集 $S$，每个都包含 $a$ 且满足上述两个等式？",
+          "title": "能至少五种方式分成两组且两组和与平方和分别相等的十二个不同整数",
+          "value": "该命题将论文提出的整数构造表述为一个可独立回答的存在性问题。每种满足条件的分法只取包含固定元素的一组，因此恰好计数一次。"
+        }
+      }
+    }
+  }
 }
